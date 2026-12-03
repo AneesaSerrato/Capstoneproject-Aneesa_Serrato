@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tattoo Designs by Aneesa Serrato</title>
+
+<style>
+  @font-face {
+    font-family: 'Yellowtail';
+    src: url("Yellowtail-Regular.ttf") format('truetype');
+  }
+
+  @font-face {
+    font-family: 'Nunito';
+    src: url("Nunito-VariableFont_wght.ttf") format('truetype');
+    font-weight: 200 1000;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Bebas Neue';
+    src: url("Bebas-Neue-Regular.ttf") format('truetype');
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    color: lightgrey;
+    background: #000;
+  }
+
+  
+  .side-art {
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    width: calc((100vw - 900px) / 2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .side-left  { left: 0; }
+  .side-right { right: 0; }
+
+  .side-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 1000px) {
+    .side-art { display: none; }
+  }
+
+  .page {
+    position: relative;
+    z-index: 1;
+    max-width: 905px;
+    margin: 0 auto;
+    padding: 30px 20px;
+  }
+
+  
+  .site-header {
+    max-width: 900px;
+    height: 180px;
+    margin: 0 auto 20px;
+    padding: 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #190303;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .site-title {
+    font-family: 'Yellowtail', cursive;
+    font-size: 65px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+    color: white;
+  }
+
+  .tagline {
+    font-size: 18px;
+    margin: 0;
+  }
+
+  
+  .marquee {
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 30s linear infinite;
+  }
+
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+
+  .marquee-copy {
+    display: flex;
+  }
+
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  figure {
+    flex: 0 0 auto;
+    margin: 0 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  figure:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  }
+
+  figure img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border: 3px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: black;
+    cursor: pointer;
+  }
+
+ 
+  .page-block {
+    background: #190303;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .tools {
+    margin-bottom: 15px;
+  }
+
+  .tools button {
+    padding: 6px 12px;
+    margin-right: 6px;
+    cursor: pointer;
+  }
+
+  h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 40px;
+    font-weight: normal;
+    color: white;
+    margin-top: 0;
+  }
+
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .description {
+    flex: 1;
+  }
+
+  .description p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 0;
+  }
+
+  .picture {
+    flex-shrink: 0;
+    text-align: right;
+    margin-top: -80px;
+  }
+
+  .picture img {
+    width: 200px;
+    height: auto;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: #fff;
+  }
+
+  @media (max-width: 600px) {
+    .content { flex-direction: column; }
+    .picture { text-align: center; margin-top: 0; }
+  }
+
+  
+  .about-button-wrap {
+    text-align: center;
+    margin-top: 25px;
+  }
+
+  .about-button {
+    display: inline-block;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    padding: 10px 30px;
+    background: #5B1919;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+
+  .about-button:hover {
+    background: #7a2424;
+  }
+</style>
+</head>
+<body>
+
+  <div class="side-art side-left">
+    <img src="floraldesignright.png" alt="">
+  </div>
+
+  <div class="side-art side-right">
+    <img src="floraldesignleft.png" alt="">
+  </div>
+
+  <main class="page">
+
+    <header class="site-header">
+      <h1 class="site-title">Tattoo Designs by Aneesa Serrato</h1>
+      <p class="tagline">Custom line work and original designs, made to last a lifetime</p>
+    </header>
+
+    <div class="marquee">
+      <div class="marquee-track">
+
+        <figure><a href="design1.jpg" target="_blank"><img src="design1.jpg" alt=""></a></figure>
+        <figure><a href="design2.jpg" target="_blank"><img src="design2.jpg" alt=""></a></figure>
+        <figure><a href="design3.jpg" target="_blank"><img src="design3.jpg" alt=""></a></figure>
+        <figure><a href="design4.jpg" target="_blank"><img src="design4.jpg" alt=""></a></figure>
+        <figure><a href="design5.jpg" target="_blank"><img src="design5.jpg" alt=""></a></figure>
+        <figure><a href="design6.jpg" target="_blank"><img src="design6.jpg" alt=""></a></figure>
+
+        <div class="marquee-copy" aria-hidden="true">
+          <figure><a href="design1.jpg" target="_blank" tabindex="-1"><img src="design1.jpg" alt=""></a></figure>
+          <figure><a href="design2.jpg" target="_blank" tabindex="-1"><img src="design2.jpg" alt=""></a></figure>
+          <figure><a href="design3.jpg" target="_blank" tabindex="-1"><img src="design3.jpg" alt=""></a></figure>
+          <figure><a href="design4.jpg" target="_blank" tabindex="-1"><img src="design4.jpg" alt=""></a></figure>
+          <figure><a href="design5.jpg" target="_blank" tabindex="-1"><img src="design5.jpg" alt=""></a></figure>
+          <figure><a href="design6.jpg" target="_blank" tabindex="-1"><img src="design6.jpg" alt=""></a></figure>
+        </div>
+
+      </div>
+    </div>
+
+    <section class="page-block">
+
+      <div class="tools">
+        <button id="sizeUp">A+</button>
+        <button id="sizeDown">A&minus;</button>
+      </div>
+
+      <h2>About Me</h2>
+
+      <div class="content">
+        <div class="description">
+          <p>
+            I'm 20 years old, and I'm starting out on a path toward becoming a tattoo artist. Right now I'm in the early stages of learning the craft, focusing on designing tattoos and developing my own style. Every sketch is a chance to practice line work, composition, and how a design will look on skin. I'm excited about the idea of creating art that people wear with them for life. Tattooing combines drawing, storytelling, and working closely with people, and I want to get better at all of it. My goal is to build a solid foundation in design now so I'm ready to start tattooing professionally in the future.
+          </p>
+        </div>
+
+        <div class="picture">
+          <img src="selfimage.jpg" width="2160" height="2880" alt="Photo of Aneesa Serrato">
+        </div>
+      </div>
+
+      <div class="about-button-wrap">
+        <a href="commissions.html" class="about-button">Click Here To Request A Commission!</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script>
+    
+    var fontSize = 100;
+    var paragraphs = document.querySelectorAll('.description p');
+
+    document.getElementById('sizeUp').addEventListener('click', function () {
+      if (fontSize < 200) {
+        fontSize += 10;
+        paragraphs.forEach(function (p) {
+          p.style.fontSize = fontSize + '%';
+        });
+      }
+    });
+
+    document.getElementById('sizeDown').addEventListener('click', function () {
+      if (fontSize > 60) {
+        fontSize -= 10;
+        paragraphs.forEach(function (p) {
+          p.style.fontSize = fontSize + '%';
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
